@@ -1,0 +1,19 @@
+# creator-commerce-event-worker
+
+> Signed Infrai webhook events routed through a typed creator-commerce queue.
+
+## What this repository proves
+
+User outcome: A compact signed webhook and queue boundary for creator subscriptions.
+Use case: signed creator events
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `Authorization: `Bearer ${this.key}``
+
+Infrai capabilities used: account.webhooks.register, queue.create, queue.publish
+Runnable entry points: see README.md
+Verification sources: `src/content_decision.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
